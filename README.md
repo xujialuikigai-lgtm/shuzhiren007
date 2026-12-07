@@ -4,11 +4,11 @@
 
 ## 数字人人物参考基底
 
-**已选定：05 号「建筑设计师 · 自然后梳」**。后续生成数字人图片和视频时，以这张正脸照作为人物相貌的基底参考。服装、发型、姿势和场景可按内容调整。
+当前正脸基准为真人正脸局部调整发型后的「自然后梳 · 柔光黑发」。早期 05 号建筑设计师图提供发型参考。左右方向以鼻尖朝向的画面一侧为准。
 
-<a href="image/%E8%81%8C%E4%B8%9A%E9%A3%8E%E6%A0%BC/05-%E5%BB%BA%E7%AD%91%E8%AE%BE%E8%AE%A1%E5%B8%88-%E8%87%AA%E7%84%B6%E5%90%8E%E6%A2%B3.png"><img src="image/%E8%81%8C%E4%B8%9A%E9%A3%8E%E6%A0%BC/05-%E5%BB%BA%E7%AD%91%E8%AE%BE%E8%AE%A1%E5%B8%88-%E8%87%AA%E7%84%B6%E5%90%8E%E6%A2%B3.png" alt="数字人人物参考基底，深灰西装配黑色内搭" width="280"></a>
+![正脸与四个已确认的转头造型](image/approved-views/contact-sheet.jpg)
 
-[查看高清原图](image/%E8%81%8C%E4%B8%9A%E9%A3%8E%E6%A0%BC/05-%E5%BB%BA%E7%AD%91%E8%AE%BE%E8%AE%A1%E5%B8%88-%E8%87%AA%E7%84%B6%E5%90%8E%E6%A2%B3.png)
+[五张独立原尺寸图片](image/approved-views/) · [M5 Max 64 GB 人物 LoRA 训练方案](training/m5-max/README.md)
 
 ## 插件下载与使用
 

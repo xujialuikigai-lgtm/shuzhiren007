@@ -1,0 +1,44 @@
+{
+  "model": "flux2-klein-base-4b",
+  "data": "smoke-data",
+  "seed": 42,
+  "steps": 40,
+  "guidance": 1.0,
+  "quantize": 8,
+  "gradient_checkpointing": true,
+  "max_resolution": 512,
+  "training_loop": {
+    "num_epochs": 20,
+    "batch_size": 1,
+    "timestep_low": 4,
+    "timestep_high": 40
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0001
+  },
+  "checkpoint": {
+    "output_path": "runs/smoke",
+    "save_frequency": 10
+  },
+  "lora_layers": {
+    "targets": [
+      {
+        "module_path": "single_transformer_blocks.{block}.attn.to_qkv_mlp_proj",
+        "blocks": {
+          "start": 0,
+          "end": 12
+        },
+        "rank": 16
+      },
+      {
+        "module_path": "single_transformer_blocks.{block}.attn.to_out",
+        "blocks": {
+          "start": 0,
+          "end": 12
+        },
+        "rank": 16
+      }
+    ]
+  }
+}
